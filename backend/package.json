@@ -1,0 +1,14 @@
+{
+  "name": "ai-engine-backend",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "fastify": "^4.0.0",
+    "@fastify/cors": "^10.0.0",
+    "ioredis": "^5.4.1",
+    "dotenv": "^16.0.0"
+  }
+}

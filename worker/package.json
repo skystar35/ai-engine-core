@@ -1,0 +1,12 @@
+{
+  "name": "ai-engine-worker",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "ioredis": "^5.4.1",
+    "dotenv": "^16.0.0"
+  }
+}
